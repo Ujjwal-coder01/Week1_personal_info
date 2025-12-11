@@ -1,0 +1,22 @@
+# **Expected Output Example**
+
+------------------------------------------------------------
+Welcome to the Personal Information Manager!
+------------------------------------------------------------
+
+Please tell me about yourself:
+------------------------------------------------------------
+Enter your favourite food: pizza
+Enter your favourite color: blue
+------------------------------------------------------------
+Personal Information:
+------------------------------------------------------------
+Name: Ujjwal Kumar
+Age: 22 years (264 months)
+City: Patna
+Hobbies: reading, coding, traveling
+Favourite Food: pizza
+Favourite Color: blue
+------------------------------------------------------------
+Thank you for using the Personal Information Manager!
+------------------------------------------------------------
